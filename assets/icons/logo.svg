@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 292 64" role="img" aria-label="Omid Reza Kazemi">
+  <g fill="none" stroke="#e8590c" stroke-width="2.6" stroke-linecap="round">
+    <path d="M8 18c11-10 22 10 33 0s22 10 33 0"/>
+    <path d="M8 28c11-10 22 10 33 0s22 10 33 0" opacity=".68"/>
+    <path d="M8 38c11-10 22 10 33 0s22 10 33 0" opacity=".38"/>
+    <path d="M8 48c11-10 22 10 33 0s22 10 33 0" opacity=".18"/>
+  </g>
+  <text x="86" y="30" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="800" font-size="23" letter-spacing="1.1" fill="#14233b">OMID REZA</text>
+  <text x="86" y="54" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="7.2" fill="#5d6b82">KAZEMI</text>
+</svg>
